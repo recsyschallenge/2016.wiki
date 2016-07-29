@@ -1,5 +1,3 @@
-# Additional Material and Details for Solutions
-
 In this sections we offer teams to add details or further explanation of their method.
 
 ## Team
