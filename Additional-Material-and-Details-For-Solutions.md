@@ -5,7 +5,7 @@ Examples of additional information could be algorithm and implementation details
 
 Please add a new page in the wiki and link it here:
 
-...
+- ...
 
 Format:
 ```
