@@ -7,5 +7,5 @@ Please add a new page in the wiki and link it here:
 
 Format:
 ```
- - TeamName, Page
+ - TeamName, PageLink
 ```
