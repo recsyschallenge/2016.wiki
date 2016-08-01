@@ -1,1 +1,0 @@
-Just testing whether restrictions allow for adding new pages.
